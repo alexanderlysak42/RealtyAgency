@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "type": "apartment",
+    "settlementCode": "UA01020010010075540",
+    "address": "вул. Центральна, 12, кв. 5",
+    "rooms": 2,
+    "area": 54.0,
+    "landArea": 0.0,
+    "description": "Простора квартира у центрі"
+  },
+  {
+    "id": 2,
+    "type": "apartment",
+    "settlementCode": "UA01020010010075540",
+    "address": "вул. Шевченка, 34, кв. 11",
+    "rooms": 3,
+    "area": 72.0,
+    "landArea": 0.0,
+    "description": "3-кімнатна квартира, добрий стан"
+  },
+  {
+    "id": 3,
+    "type": "house",
+    "settlementCode": "UA01020030010043419",
+    "address": "вул. Садова, 7",
+    "rooms": 4,
+    "area": 120.0,
+    "landArea": 8.0,
+    "description": "Будинок з ділянкою 8 соток"
+  },
+  {
+    "id": 4,
+    "type": "land",
+    "settlementCode": "UA01020010020030666",
+    "address": "вул. Польова, ділянка 3",
+    "rooms": 0,
+    "area": 0.0,
+    "landArea": 15.0,
+    "description": "Земельна ділянка під забудову"
+  },
+  {
+    "id": 5,
+    "type": "apartment",
+    "settlementCode": "UA01020030010043419",
+    "address": "пр. Незалежності, 21, кв. 3",
+    "rooms": 1,
+    "area": 38.0,
+    "landArea": 0.0,
+    "description": "Однокімнатна квартира"
+  }
+]

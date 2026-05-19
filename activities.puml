@@ -1,0 +1,86 @@
+
+@startuml activity_matching
+' =====================================================================
+' 3.3 Діаграма діяльності — MatchingService::matches()
+' Алгоритм перевірки відповідності пари «пропозиція–заявка»
+' =====================================================================
+
+skinparam activityFontSize 13
+skinparam activityBackgroundColor #EBF5FB
+skinparam activityBorderColor #2980B9
+skinparam activityDiamondBackgroundColor #FEF9E7
+skinparam activityDiamondBorderColor #E67E22
+skinparam arrowColor #2C3E50
+skinparam arrowThickness 1.5
+skinparam activityStartColor #2ECC71
+skinparam activityEndColor #E74C3C
+
+title Алгоритм MatchingService::matches(demand, offer, realEstate)
+
+start
+
+:Отримати параметри:\nDemand, Offer, RealEstate;
+
+' --- Критерій 1 ---
+if (demand.excludedSettlementIds\nмістить re.settlementCode?) then (так)
+    :return **false**\n<color:red>Населений пункт виключений</color>;
+    stop
+else (ні)
+endif
+
+' --- Критерій 2 ---
+if (demand.anyType == false?) then (так)
+    if (re.type != demand.type?) then (так)
+        :return **false**\n<color:red>Тип нерухомості не збігається</color>;
+        stop
+    else (ні)
+    endif
+else (ні — будь-який тип)
+endif
+
+' --- Критерій 3 ---
+if (demand.maxPrice > 0?) then (так)
+    if (offer.price > demand.maxPrice?) then (так)
+        :return **false**\n<color:red>Ціна перевищує максимум заявки</color>;
+        stop
+    else (ні)
+    endif
+else (ні — обмеження відсутнє)
+endif
+
+' --- Критерій 4 ---
+if (re.type != Land?) then (так — перевіряємо кімнати)
+    if (demand.minRooms > 0\nта re.rooms < demand.minRooms?) then (так)
+        :return **false**\n<color:red>Кімнат менше мінімуму</color>;
+        stop
+    else (ні)
+    endif
+
+    if (demand.maxRooms > 0\nта re.rooms > demand.maxRooms?) then (так)
+        :return **false**\n<color:red>Кімнат більше максимуму</color>;
+        stop
+    else (ні)
+    endif
+else (ні — земля, пропускаємо)
+endif
+
+' --- Критерій 5 ---
+:Визначити площу:\narea = (re.type == Land)\n? re.landArea : re.area;
+
+if (demand.minArea > 0\nта area < demand.minArea?) then (так)
+    :return **false**\n<color:red>Площа менша за мінімум</color>;
+    stop
+else (ні)
+endif
+
+if (demand.maxArea > 0\nта area > demand.maxArea?) then (так)
+    :return **false**\n<color:red>Площа перевищує максимум</color>;
+    stop
+else (ні)
+endif
+
+:return **true**\n<color:green>Пара відповідає всім критеріям</color>;
+
+stop
+
+@enduml

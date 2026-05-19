@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "real_estate_id": 1,
+    "price": 45000.0,
+    "contact_name": "Іваненко Петро Михайлович",
+    "contact_phone": "+380501234567",
+    "notes": ""
+  },
+  {
+    "id": 2,
+    "real_estate_id": 2,
+    "price": 68000.0,
+    "contact_name": "Коваленко Марія Іванівна",
+    "contact_phone": "+380672345678",
+    "notes": "Торг доречний"
+  },
+  {
+    "id": 3,
+    "real_estate_id": 3,
+    "price": 95000.0,
+    "contact_name": "Бондаренко Олег Васильович",
+    "contact_phone": "+380633456789",
+    "notes": "Терміновий продаж"
+  },
+  {
+    "id": 4,
+    "real_estate_id": 4,
+    "price": 12000.0,
+    "contact_name": "Мельник Тетяна Олексіївна",
+    "contact_phone": "+380734567890",
+    "notes": ""
+  },
+  {
+    "id": 5,
+    "real_estate_id": 5,
+    "price": 28000.0,
+    "contact_name": "Шевченко Андрій Петрович",
+    "contact_phone": "+380955678901",
+    "notes": ""
+  }
+]

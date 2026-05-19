@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "anyType": false,
+    "type": "apartment",
+    "minRooms": 2,
+    "maxRooms": 3,
+    "minArea": 45.0,
+    "maxArea": 0.0,
+    "maxPrice": 70000.0,
+    "contactName": "Гриценко Василь Миколайович",
+    "contactPhone": "+380501111111",
+    "notes": "Шукаю 2-3 кімнатну квартиру",
+    "excludedSettlementIds": []
+  },
+  {
+    "id": 2,
+    "anyType": false,
+    "type": "house",
+    "minRooms": 3,
+    "maxRooms": 0,
+    "minArea": 80.0,
+    "maxArea": 0.0,
+    "maxPrice": 120000.0,
+    "contactName": "Лисенко Ірина Сергіївна",
+    "contactPhone": "+380672222222",
+    "notes": "Будинок з ділянкою",
+    "excludedSettlementIds": []
+  },
+  {
+    "id": 3,
+    "anyType": true,
+    "type": "apartment",
+    "minRooms": 0,
+    "maxRooms": 0,
+    "minArea": 0.0,
+    "maxArea": 0.0,
+    "maxPrice": 50000.0,
+    "contactName": "Кравченко Дмитро Олегович",
+    "contactPhone": "+380633333333",
+    "notes": "Будь-що до 50 тис.",
+    "excludedSettlementIds": []
+  },
+  {
+    "id": 4,
+    "anyType": false,
+    "type": "land",
+    "minRooms": 0,
+    "maxRooms": 0,
+    "minArea": 10.0,
+    "maxArea": 0.0,
+    "maxPrice": 20000.0,
+    "contactName": "Савченко Олена Юріївна",
+    "contactPhone": "+380734444444",
+    "notes": "Земля під будівництво",
+    "excludedSettlementIds": []
+  }
+]
